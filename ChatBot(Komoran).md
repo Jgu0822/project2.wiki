@@ -331,5 +331,4 @@ function weatherFn(cityVal) {
 }
 ```
 </details>
-![Untitled (3)](https://user-images.githubusercontent.com/116870666/234748287-42b0fc9c-28d5-487d-87ff-bfc49ff21e7f.png)
 
